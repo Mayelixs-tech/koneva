@@ -28,7 +28,10 @@
       "permissions": [
         "RECORD_AUDIO",
         "CAMERA",
-        "POST_NOTIFICATIONS"
+        "POST_NOTIFICATIONS",
+        "MODIFY_AUDIO_SETTINGS",
+        "ACCESS_NETWORK_STATE",
+        "BLUETOOTH_CONNECT"
       ]
     },
     "web": {
@@ -41,7 +44,8 @@
           "icon": "./assets/images/koneva-logo.png",
           "color": "#2355BE"
         }
-      ]
+      ],
+      "@config-plugins/react-native-webrtc"
     ],
     "extra": {
       "eas": {
