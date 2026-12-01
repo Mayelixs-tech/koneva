@@ -6,18 +6,36 @@
   "build": {
     "development": {
       "developmentClient": true,
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "6b0ef6b8001428345a58",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "koneva_db",
+        "EXPO_PUBLIC_APPWRITE_BUCKET_ID": "koneva_media"
+      }
     },
     "preview": {
       "distribution": "internal",
+      "channel": "preview",
       "android": {
         "buildType": "apk"
       },
-      "channel": "preview"
+      "env": {
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "6b0ef6b8001428345a58",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "koneva_db",
+        "EXPO_PUBLIC_APPWRITE_BUCKET_ID": "koneva_media"
+      }
     },
     "production": {
       "autoIncrement": true,
-      "channel": "production"
+      "channel": "production",
+      "env": {
+        "EXPO_PUBLIC_APPWRITE_ENDPOINT": "https://cloud.appwrite.io/v1",
+        "EXPO_PUBLIC_APPWRITE_PROJECT_ID": "6b0ef6b8001428345a58",
+        "EXPO_PUBLIC_APPWRITE_DATABASE_ID": "koneva_db",
+        "EXPO_PUBLIC_APPWRITE_BUCKET_ID": "koneva_media"
+      }
     }
   }
 }

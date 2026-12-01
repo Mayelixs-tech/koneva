@@ -41,8 +41,7 @@
           "icon": "./assets/images/koneva-logo.png",
           "color": "#2355BE"
         }
-      ],
-      "expo-asset"
+      ]
     ],
     "extra": {
       "eas": {
