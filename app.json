@@ -41,12 +41,19 @@
           "icon": "./assets/images/koneva-logo.png",
           "color": "#2355BE"
         }
-      ]
+      ],
+      "expo-asset"
     ],
     "extra": {
       "eas": {
         "projectId": "35a26f80-1212-49ff-b7a0-8ef5f0da36ad"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/35a26f80-1212-49ff-b7a0-8ef5f0da36ad"
     }
   }
 }
