@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Koneva",
+    "slug": "koneva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/koneva-logo.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/koneva-logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F3F7FD"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.koneva.mobile",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Koneva utilise le microphone pour vos notes vocales et appels audio/vidéo.",
+        "NSCameraUsageDescription": "Koneva utilise la caméra pour vos appels vidéo, statuts et réels."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/koneva-logo.png",
+        "backgroundColor": "#F3F7FD"
+      },
+      "package": "app.koneva.mobile",
+      "permissions": [
+        "RECORD_AUDIO",
+        "CAMERA",
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/koneva-logo.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/koneva-logo.png",
+          "color": "#2355BE"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "35a26f80-1212-49ff-b7a0-8ef5f0da36ad"
+      }
+    }
+  }
+}
