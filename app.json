@@ -15,8 +15,8 @@
       "supportsTablet": true,
       "bundleIdentifier": "app.koneva.mobile",
       "infoPlist": {
-        "NSMicrophoneUsageDescription": "Koneva utilise le microphone pour vos notes vocales et appels audio/vidéo.",
-        "NSCameraUsageDescription": "Koneva utilise la caméra pour vos appels vidéo, statuts et réels."
+        "NSMicrophoneUsageDescription": "Koneva utilise le microphone pour vos notes vocales et appels audio/vid\u00e9o.",
+        "NSCameraUsageDescription": "Koneva utilise la cam\u00e9ra pour vos appels vid\u00e9o, statuts et r\u00e9els."
       }
     },
     "android": {

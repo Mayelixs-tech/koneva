@@ -12,6 +12,7 @@
    - `appointments` : `creatorId` (string), `title` (string), `dayLabel` (string), `timeSlot` (string), `withName` (string), `status` (string)
    - `tasks` : `userId` (string), `dayLabel` (string), `title` (string), `reminderTime` (string), `done` (boolean)
    - `reels` : `authorId` (string), `authorHandle` (string), `caption` (string), `tags` (string), `videoUrl` (string), `likesCount` (integer)
+   - `call_signals` (signalisation WebRTC temps réel) : `roomId` (string), `senderId` (string), `kind` (string), `data` (string, taille 8000)
    - `calls` : `callerId` (string), `calleeName` (string), `isVideo` (boolean), `direction` (string), `durationLabel` (string)
 5. Dans **Storage → Create bucket** :
    - Bucket ID : `koneva_media` (Permissions : `Role: users` → Create/Read).
